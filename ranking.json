@@ -4,10 +4,10 @@
   "dailyTimeZone": "America/New_York",
   "rankingLimit": 100,
   "source": "https://incels.is/members/?key=most_posts",
-  "updatedAt": "2026-12-04T04:13:55.177Z",
-  "updatedAtMs": 1796357635177,
-  "nextUpdateAt": "2026-12-04T04:55:00.000Z",
-  "nextUpdateAtMs": 1796360100000,
+  "updatedAt": "2026-12-04T04:55:01.518Z",
+  "updatedAtMs": 1796360101518,
+  "nextUpdateAt": "2026-12-04T05:05:00.000Z",
+  "nextUpdateAtMs": 1796360700000,
   "updateIntervalMinutes": null,
   "scheduledScanTimesNewYork": [
     "00:05",
@@ -17,13 +17,13 @@
   "sourcePages": 1,
   "stats": {
     "users": 100,
-    "combinedPosts": 10115142
+    "combinedPosts": 10115147
   },
   "dailyTracking": {
     "dateKey": "2026-12-03",
     "timeZone": "America/New_York",
     "startedAt": 1796274301213,
-    "lastUpdatedAt": 1796357635177,
+    "lastUpdatedAt": 1796360101518,
     "currentLeaders": [
       {
         "dateKey": "2026-12-03",
@@ -37,8 +37,8 @@
         "profileUrl": "https://incels.is/members/adolf-hitler.112280/",
         "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/112280.jpg?v=1795658172",
         "trackingStartedAt": 1796274301213,
-        "trackingEndedAt": 1796357635177,
-        "finalizedAt": 1796357635516,
+        "trackingEndedAt": 1796360101518,
+        "finalizedAt": 1796360101957,
         "isAliased": false
       }
     ],
@@ -54,8 +54,8 @@
       "profileUrl": "https://incels.is/members/adolf-hitler.112280/",
       "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/112280.jpg?v=1795658172",
       "trackingStartedAt": 1796274301213,
-      "trackingEndedAt": 1796357635177,
-      "finalizedAt": 1796357635516,
+      "trackingEndedAt": 1796360101518,
+      "finalizedAt": 1796360101957,
       "isAliased": false
     }
   },
@@ -138273,7 +138273,7 @@
       "dateKey": "2026-12-03",
       "timeZone": "America/New_York",
       "startedAt": 1796274301213,
-      "lastUpdatedAt": 1796357635177,
+      "lastUpdatedAt": 1796360101518,
       "finalized": false,
       "finalizedAt": null,
       "users": [
@@ -138359,8 +138359,8 @@
           "userId": "62916",
           "isAliased": false,
           "startPosts": 40880,
-          "postsGained": 70,
-          "endPosts": 40950,
+          "postsGained": 72,
+          "endPosts": 40952,
           "finalRank": 39,
           "profileUrl": "https://incels.is/members/shark.62916/",
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/62916.jpg?v=1792429819"
@@ -138487,6 +138487,17 @@
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/46587.jpg?v=1789975795"
         },
         {
+          "username": "weasel",
+          "userId": "48265",
+          "isAliased": true,
+          "startPosts": 29784,
+          "postsGained": 19,
+          "endPosts": 29803,
+          "finalRank": 60,
+          "profileUrl": "",
+          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/48265.jpg?v=1796273796"
+        },
+        {
           "username": "Izayacel",
           "userId": "6579",
           "isAliased": false,
@@ -138496,17 +138507,6 @@
           "finalRank": 64,
           "profileUrl": "https://incels.is/members/izayacel.6579/",
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/6579.jpg?v=1794918563"
-        },
-        {
-          "username": "weasel",
-          "userId": "48265",
-          "isAliased": true,
-          "startPosts": 29784,
-          "postsGained": 18,
-          "endPosts": 29802,
-          "finalRank": 60,
-          "profileUrl": "",
-          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/48265.jpg?v=1796273796"
         },
         {
           "username": "LeFrenchCel",
@@ -138619,6 +138619,17 @@
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/45911.jpg?v=1792997639"
         },
         {
+          "username": "Diddy",
+          "userId": "48620",
+          "isAliased": false,
+          "startPosts": 37208,
+          "postsGained": 10,
+          "endPosts": 37218,
+          "finalRank": 44,
+          "profileUrl": "https://incels.is/members/diddy.48620/",
+          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/48620.jpg?v=1776818243"
+        },
+        {
           "username": "Pancakecel",
           "userId": "32353",
           "isAliased": false,
@@ -138628,17 +138639,6 @@
           "finalRank": 56,
           "profileUrl": "https://incels.is/members/pancakecel.32353/",
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/32353.jpg?v=1725498018"
-        },
-        {
-          "username": "Diddy",
-          "userId": "48620",
-          "isAliased": false,
-          "startPosts": 37208,
-          "postsGained": 8,
-          "endPosts": 37216,
-          "finalRank": 44,
-          "profileUrl": "https://incels.is/members/diddy.48620/",
-          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/48620.jpg?v=1776818243"
         },
         {
           "username": "DepravedAndDeprived",
@@ -139851,8 +139851,8 @@
     {
       "rank": 39,
       "username": "Shark",
-      "posts": 40950,
-      "postDelta": 70,
+      "posts": 40952,
+      "postDelta": 72,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
@@ -139911,8 +139911,8 @@
     {
       "rank": 44,
       "username": "Diddy",
-      "posts": 37216,
-      "postDelta": 8,
+      "posts": 37218,
+      "postDelta": 10,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
@@ -140103,8 +140103,8 @@
     {
       "rank": 60,
       "username": "weasel",
-      "posts": 29802,
-      "postDelta": 18,
+      "posts": 29803,
+      "postDelta": 19,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": true,
