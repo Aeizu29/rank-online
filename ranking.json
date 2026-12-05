@@ -4,8 +4,8 @@
   "dailyTimeZone": "America/New_York",
   "rankingLimit": 100,
   "source": "https://incels.is/members/?key=most_posts",
-  "updatedAt": "2026-12-05T05:05:01.039Z",
-  "updatedAtMs": 1796447101039,
+  "updatedAt": "2026-12-05T07:02:25.091Z",
+  "updatedAtMs": 1796454145091,
   "nextUpdateAt": "2026-12-06T04:55:00.000Z",
   "nextUpdateAtMs": 1796532900000,
   "updateIntervalMinutes": null,
@@ -17,61 +17,45 @@
   "sourcePages": 1,
   "stats": {
     "users": 100,
-    "combinedPosts": 10123817
+    "combinedPosts": 10123830
   },
   "dailyTracking": {
     "dateKey": "2026-12-05",
     "timeZone": "America/New_York",
     "startedAt": 1796447101039,
-    "lastUpdatedAt": 1796447101039,
+    "lastUpdatedAt": 1796454145091,
     "currentLeaders": [
       {
         "dateKey": "2026-12-05",
         "timeZone": "America/New_York",
-        "username": "Hermit",
-        "userId": "72876",
-        "postsGained": 1,
-        "startPosts": 673008,
-        "endPosts": 673009,
-        "finalRank": 3,
-        "profileUrl": "https://incels.is/members/hermit.72876/",
-        "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/72876.jpg?v=1796383808",
+        "username": "Tšuudi",
+        "userId": "89056",
+        "postsGained": 8,
+        "startPosts": 49796,
+        "endPosts": 49804,
+        "finalRank": 31,
+        "profileUrl": "https://incels.is/members/tsuudi.89056/",
+        "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/89056.jpg?v=1796173045",
         "trackingStartedAt": 1796447101039,
-        "trackingEndedAt": 1796447101039,
-        "finalizedAt": 1796447101358,
-        "isAliased": false
-      },
-      {
-        "dateKey": "2026-12-05",
-        "timeZone": "America/New_York",
-        "username": "wereq",
-        "userId": "45911",
-        "postsGained": 1,
-        "startPosts": 50303,
-        "endPosts": 50304,
-        "finalRank": 29,
-        "profileUrl": "https://incels.is/members/wereq.45911/",
-        "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/45911.jpg?v=1792997639",
-        "trackingStartedAt": 1796447101039,
-        "trackingEndedAt": 1796447101039,
-        "finalizedAt": 1796447101358,
+        "trackingEndedAt": 1796454145091,
+        "finalizedAt": 1796454145466,
         "isAliased": false
       }
     ],
     "currentLeader": {
       "dateKey": "2026-12-05",
       "timeZone": "America/New_York",
-      "username": "Hermit",
-      "userId": "72876",
-      "postsGained": 1,
-      "startPosts": 673008,
-      "endPosts": 673009,
-      "finalRank": 3,
-      "profileUrl": "https://incels.is/members/hermit.72876/",
-      "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/72876.jpg?v=1796383808",
+      "username": "Tšuudi",
+      "userId": "89056",
+      "postsGained": 8,
+      "startPosts": 49796,
+      "endPosts": 49804,
+      "finalRank": 31,
+      "profileUrl": "https://incels.is/members/tsuudi.89056/",
+      "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/89056.jpg?v=1796173045",
       "trackingStartedAt": 1796447101039,
-      "trackingEndedAt": 1796447101039,
-      "finalizedAt": 1796447101358,
+      "trackingEndedAt": 1796454145091,
+      "finalizedAt": 1796454145466,
       "isAliased": false
     }
   },
@@ -140552,10 +140536,32 @@
       "dateKey": "2026-12-05",
       "timeZone": "America/New_York",
       "startedAt": 1796447101039,
-      "lastUpdatedAt": 1796447101039,
+      "lastUpdatedAt": 1796454145091,
       "finalized": false,
       "finalizedAt": null,
       "users": [
+        {
+          "username": "Tšuudi",
+          "userId": "89056",
+          "isAliased": false,
+          "startPosts": 49796,
+          "postsGained": 8,
+          "endPosts": 49804,
+          "finalRank": 31,
+          "profileUrl": "https://incels.is/members/tsuudi.89056/",
+          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/89056.jpg?v=1796173045"
+        },
+        {
+          "username": "Problematicusername2",
+          "userId": "64201",
+          "isAliased": true,
+          "startPosts": 28721,
+          "postsGained": 3,
+          "endPosts": 28724,
+          "finalRank": 66,
+          "profileUrl": "",
+          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/64201.jpg?v=1796213594"
+        },
         {
           "username": "Hermit",
           "userId": "72876",
@@ -140577,6 +140583,28 @@
           "finalRank": 29,
           "profileUrl": "https://incels.is/members/wereq.45911/",
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/45911.jpg?v=1792997639"
+        },
+        {
+          "username": "SCAT PACK",
+          "userId": "66267",
+          "isAliased": false,
+          "startPosts": 41758,
+          "postsGained": 1,
+          "endPosts": 41759,
+          "finalRank": 36,
+          "profileUrl": "https://incels.is/members/scat-pack.66267/",
+          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/66267.jpg?v=1795961446"
+        },
+        {
+          "username": "Lv99_BixNood",
+          "userId": "1672",
+          "isAliased": false,
+          "startPosts": 25468,
+          "postsGained": 1,
+          "endPosts": 25469,
+          "finalRank": 75,
+          "profileUrl": "https://incels.is/members/lv99_bixnood.1672/",
+          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/1672.jpg?v=1521990097"
         },
         {
           "username": "Animecel2D",
@@ -140887,17 +140915,6 @@
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/5730.jpg?v=1766741417"
         },
         {
-          "username": "Tšuudi",
-          "userId": "89056",
-          "isAliased": false,
-          "startPosts": 49796,
-          "postsGained": 0,
-          "endPosts": 49796,
-          "finalRank": 31,
-          "profileUrl": "https://incels.is/members/tsuudi.89056/",
-          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/89056.jpg?v=1796173045"
-        },
-        {
           "username": "Transcended Trucel",
           "userId": "17162",
           "isAliased": false,
@@ -140940,17 +140957,6 @@
           "finalRank": 35,
           "profileUrl": "https://incels.is/members/nihility.20071/",
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/20071.jpg?v=1640285059"
-        },
-        {
-          "username": "SCAT PACK",
-          "userId": "66267",
-          "isAliased": false,
-          "startPosts": 41758,
-          "postsGained": 0,
-          "endPosts": 41758,
-          "finalRank": 36,
-          "profileUrl": "https://incels.is/members/scat-pack.66267/",
-          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/66267.jpg?v=1795961446"
         },
         {
           "username": "cars on the psp",
@@ -141272,17 +141278,6 @@
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/321.jpg?v=1756749984"
         },
         {
-          "username": "Problematicusername2",
-          "userId": "64201",
-          "isAliased": true,
-          "startPosts": 28721,
-          "postsGained": 0,
-          "endPosts": 28721,
-          "finalRank": 66,
-          "profileUrl": "",
-          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/64201.jpg?v=1796213594"
-        },
-        {
           "username": "PLA1092",
           "userId": "40761",
           "isAliased": false,
@@ -141369,17 +141364,6 @@
           "finalRank": 74,
           "profileUrl": "https://incels.is/members/hoodpreet.49986/",
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/49986.jpg?v=1789572366"
-        },
-        {
-          "username": "Lv99_BixNood",
-          "userId": "1672",
-          "isAliased": false,
-          "startPosts": 25468,
-          "postsGained": 0,
-          "endPosts": 25468,
-          "finalRank": 75,
-          "profileUrl": "https://incels.is/members/lv99_bixnood.1672/",
-          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/1672.jpg?v=1521990097"
         },
         {
           "username": "Caesercel",
@@ -142023,8 +142007,8 @@
     {
       "rank": 31,
       "username": "Tšuudi",
-      "posts": 49796,
-      "postDelta": 0,
+      "posts": 49804,
+      "postDelta": 8,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
@@ -142083,8 +142067,8 @@
     {
       "rank": 36,
       "username": "SCAT PACK",
-      "posts": 41758,
-      "postDelta": 0,
+      "posts": 41759,
+      "postDelta": 1,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
@@ -142443,8 +142427,8 @@
     {
       "rank": 66,
       "username": "Problematicusername2",
-      "posts": 28721,
-      "postDelta": 0,
+      "posts": 28724,
+      "postDelta": 3,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": true,
@@ -142551,8 +142535,8 @@
     {
       "rank": 75,
       "username": "Lv99_BixNood",
-      "posts": 25468,
-      "postDelta": 0,
+      "posts": 25469,
+      "postDelta": 1,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
