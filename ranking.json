@@ -4,10 +4,10 @@
   "dailyTimeZone": "America/New_York",
   "rankingLimit": 100,
   "source": "https://incels.is/members/?key=most_posts",
-  "updatedAt": "2026-12-12T04:31:44.025Z",
-  "updatedAtMs": 1797049904025,
-  "nextUpdateAt": "2026-12-12T04:55:00.000Z",
-  "nextUpdateAtMs": 1797051300000,
+  "updatedAt": "2026-12-12T04:55:01.079Z",
+  "updatedAtMs": 1797051301079,
+  "nextUpdateAt": "2026-12-12T05:05:00.000Z",
+  "nextUpdateAtMs": 1797051900000,
   "updateIntervalMinutes": null,
   "scheduledScanTimesNewYork": [
     "00:05",
@@ -17,13 +17,13 @@
   "sourcePages": 1,
   "stats": {
     "users": 100,
-    "combinedPosts": 10492429
+    "combinedPosts": 10492878
   },
   "dailyTracking": {
     "dateKey": "2026-12-11",
     "timeZone": "America/New_York",
     "startedAt": 1796965501181,
-    "lastUpdatedAt": 1797049904025,
+    "lastUpdatedAt": 1797051301079,
     "currentLeaders": [
       {
         "dateKey": "2026-12-11",
@@ -37,8 +37,8 @@
         "profileUrl": "https://incels.is/members/incinerated.101165/",
         "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/101165.jpg?v=1796907200",
         "trackingStartedAt": 1796965501181,
-        "trackingEndedAt": 1797049904025,
-        "finalizedAt": 1797049904363,
+        "trackingEndedAt": 1797051301079,
+        "finalizedAt": 1797051301407,
         "isAliased": false
       }
     ],
@@ -54,8 +54,8 @@
       "profileUrl": "https://incels.is/members/incinerated.101165/",
       "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/101165.jpg?v=1796907200",
       "trackingStartedAt": 1796965501181,
-      "trackingEndedAt": 1797049904025,
-      "finalizedAt": 1797049904363,
+      "trackingEndedAt": 1797051301079,
+      "finalizedAt": 1797051301407,
       "isAliased": false
     }
   },
@@ -147325,7 +147325,7 @@
       "dateKey": "2026-12-11",
       "timeZone": "America/New_York",
       "startedAt": 1796965501181,
-      "lastUpdatedAt": 1797049904025,
+      "lastUpdatedAt": 1797051301079,
       "finalized": false,
       "finalizedAt": null,
       "users": [
@@ -147345,8 +147345,8 @@
           "userId": "112280",
           "isAliased": false,
           "startPosts": 91651,
-          "postsGained": 2451,
-          "endPosts": 94102,
+          "postsGained": 2897,
+          "endPosts": 94548,
           "finalRank": 22,
           "profileUrl": "https://incels.is/members/adolf-hitler.112280/",
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/112280.jpg?v=1795658172"
@@ -147367,8 +147367,8 @@
           "userId": "72876",
           "isAliased": false,
           "startPosts": 679019,
-          "postsGained": 1985,
-          "endPosts": 681004,
+          "postsGained": 1986,
+          "endPosts": 681005,
           "finalRank": 3,
           "profileUrl": "https://incels.is/members/hermit.72876/",
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/72876.jpg?v=1796899694"
@@ -147620,8 +147620,8 @@
           "userId": "48620",
           "isAliased": false,
           "startPosts": 37394,
-          "postsGained": 16,
-          "endPosts": 37410,
+          "postsGained": 17,
+          "endPosts": 37411,
           "finalRank": 45,
           "profileUrl": "https://incels.is/members/diddy.48620/",
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/48620.jpg?v=1776818243"
@@ -147748,6 +147748,17 @@
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/61345.jpg?v=1712989383"
         },
         {
+          "username": "Zer0/∞",
+          "userId": "35710",
+          "isAliased": false,
+          "startPosts": 24559,
+          "postsGained": 5,
+          "endPosts": 24564,
+          "finalRank": 81,
+          "profileUrl": "https://incels.is/members/zer0.35710/",
+          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/35710.jpg?v=1690685336"
+        },
+        {
           "username": "weasel",
           "userId": "48265",
           "isAliased": true,
@@ -147757,17 +147768,6 @@
           "finalRank": 63,
           "profileUrl": "",
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/48265.jpg?v=1796972327"
-        },
-        {
-          "username": "Zer0/∞",
-          "userId": "35710",
-          "isAliased": false,
-          "startPosts": 24559,
-          "postsGained": 4,
-          "endPosts": 24563,
-          "finalRank": 81,
-          "profileUrl": "https://incels.is/members/zer0.35710/",
-          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/35710.jpg?v=1690685336"
         },
         {
           "username": "cripplecel",
@@ -148471,8 +148471,8 @@
     {
       "rank": 3,
       "username": "Hermit",
-      "posts": 681004,
-      "postDelta": 1985,
+      "posts": 681005,
+      "postDelta": 1986,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
@@ -148699,8 +148699,8 @@
     {
       "rank": 22,
       "username": "Adolf Hitler",
-      "posts": 94102,
-      "postDelta": 2451,
+      "posts": 94548,
+      "postDelta": 2897,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
@@ -148975,8 +148975,8 @@
     {
       "rank": 45,
       "username": "Diddy",
-      "posts": 37410,
-      "postDelta": 16,
+      "posts": 37411,
+      "postDelta": 17,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
@@ -149037,7 +149037,7 @@
       "username": "Incinerated",
       "posts": 36168,
       "postDelta": 5541,
-      "rankDelta": 2,
+      "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
       "userId": "101165",
@@ -149049,7 +149049,7 @@
       "username": "ihaveno1",
       "posts": 35978,
       "postDelta": 0,
-      "rankDelta": -1,
+      "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
       "userId": "15705",
@@ -149061,7 +149061,7 @@
       "username": "Ritalincel",
       "posts": 35840,
       "postDelta": 0,
-      "rankDelta": -1,
+      "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
       "userId": "1795",
@@ -149407,8 +149407,8 @@
     {
       "rank": 81,
       "username": "Zer0/∞",
-      "posts": 24563,
-      "postDelta": 4,
+      "posts": 24564,
+      "postDelta": 5,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
