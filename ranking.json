@@ -4,10 +4,10 @@
   "dailyTimeZone": "America/New_York",
   "rankingLimit": 100,
   "source": "https://incels.is/members/?key=most_posts",
-  "updatedAt": "2026-12-15T04:49:18.672Z",
-  "updatedAtMs": 1797310158672,
-  "nextUpdateAt": "2026-12-15T04:55:00.000Z",
-  "nextUpdateAtMs": 1797310500000,
+  "updatedAt": "2026-12-15T04:55:00.970Z",
+  "updatedAtMs": 1797310500970,
+  "nextUpdateAt": "2026-12-15T05:05:00.000Z",
+  "nextUpdateAtMs": 1797311100000,
   "updateIntervalMinutes": null,
   "scheduledScanTimesNewYork": [
     "00:05",
@@ -17,28 +17,28 @@
   "sourcePages": 1,
   "stats": {
     "users": 100,
-    "combinedPosts": 10514673
+    "combinedPosts": 10514684
   },
   "dailyTracking": {
     "dateKey": "2026-12-14",
     "timeZone": "America/New_York",
     "startedAt": 1797224701246,
-    "lastUpdatedAt": 1797310158672,
+    "lastUpdatedAt": 1797310500970,
     "currentLeaders": [
       {
         "dateKey": "2026-12-14",
         "timeZone": "America/New_York",
         "username": "Adolf Hitler",
         "userId": "112280",
-        "postsGained": 2990,
+        "postsGained": 2992,
         "startPosts": 99027,
-        "endPosts": 102017,
+        "endPosts": 102019,
         "finalRank": 22,
         "profileUrl": "https://incels.is/members/adolf-hitler.112280/",
         "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/112280.jpg?v=1795658172",
         "trackingStartedAt": 1797224701246,
-        "trackingEndedAt": 1797310158672,
-        "finalizedAt": 1797310159003,
+        "trackingEndedAt": 1797310500970,
+        "finalizedAt": 1797310501292,
         "isAliased": false
       }
     ],
@@ -47,15 +47,15 @@
       "timeZone": "America/New_York",
       "username": "Adolf Hitler",
       "userId": "112280",
-      "postsGained": 2990,
+      "postsGained": 2992,
       "startPosts": 99027,
-      "endPosts": 102017,
+      "endPosts": 102019,
       "finalRank": 22,
       "profileUrl": "https://incels.is/members/adolf-hitler.112280/",
       "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/112280.jpg?v=1795658172",
       "trackingStartedAt": 1797224701246,
-      "trackingEndedAt": 1797310158672,
-      "finalizedAt": 1797310159003,
+      "trackingEndedAt": 1797310500970,
+      "finalizedAt": 1797310501292,
       "isAliased": false
     }
   },
@@ -150725,7 +150725,7 @@
       "dateKey": "2026-12-14",
       "timeZone": "America/New_York",
       "startedAt": 1797224701246,
-      "lastUpdatedAt": 1797310158672,
+      "lastUpdatedAt": 1797310500970,
       "finalized": false,
       "finalizedAt": null,
       "users": [
@@ -150734,8 +150734,8 @@
           "userId": "112280",
           "isAliased": false,
           "startPosts": 99027,
-          "postsGained": 2990,
-          "endPosts": 102017,
+          "postsGained": 2992,
+          "endPosts": 102019,
           "finalRank": 22,
           "profileUrl": "https://incels.is/members/adolf-hitler.112280/",
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/112280.jpg?v=1795658172"
@@ -150811,8 +150811,8 @@
           "userId": "89056",
           "isAliased": false,
           "startPosts": 51102,
-          "postsGained": 77,
-          "endPosts": 51179,
+          "postsGained": 80,
+          "endPosts": 51182,
           "finalRank": 29,
           "profileUrl": "https://incels.is/members/tsuudi.89056/",
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/89056.jpg?v=1796173045"
@@ -150822,8 +150822,8 @@
           "userId": "49986",
           "isAliased": false,
           "startPosts": 25758,
-          "postsGained": 50,
-          "endPosts": 25808,
+          "postsGained": 52,
+          "endPosts": 25810,
           "finalRank": 75,
           "profileUrl": "https://incels.is/members/hoodpreet.49986/",
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/49986.jpg?v=1789572366"
@@ -150921,8 +150921,8 @@
           "userId": "63622",
           "isAliased": false,
           "startPosts": 27720,
-          "postsGained": 29,
-          "endPosts": 27749,
+          "postsGained": 30,
+          "endPosts": 27750,
           "finalRank": 68,
           "profileUrl": "https://incels.is/members/fuckyou.63622/",
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/63622.jpg?v=1796149530"
@@ -150943,8 +150943,8 @@
           "userId": "73976",
           "isAliased": false,
           "startPosts": 20478,
-          "postsGained": 24,
-          "endPosts": 20502,
+          "postsGained": 25,
+          "endPosts": 20503,
           "finalRank": 93,
           "profileUrl": "https://incels.is/members/gluttony.73976/",
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/73976.jpg?v=1793563546"
@@ -151060,6 +151060,17 @@
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/72847.jpg?v=1797161659"
         },
         {
+          "username": "Rezecel",
+          "userId": "59719",
+          "isAliased": false,
+          "startPosts": 673458,
+          "postsGained": 9,
+          "endPosts": 673467,
+          "finalRank": 4,
+          "profileUrl": "https://incels.is/members/rezecel.59719/",
+          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/59719.jpg?v=1797033800"
+        },
+        {
           "username": "SociallyStunted",
           "userId": "82228",
           "isAliased": false,
@@ -151091,17 +151102,6 @@
           "finalRank": 55,
           "profileUrl": "https://incels.is/members/kay.47736/",
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/47736.jpg?v=1797258916"
-        },
-        {
-          "username": "Rezecel",
-          "userId": "59719",
-          "isAliased": false,
-          "startPosts": 673458,
-          "postsGained": 7,
-          "endPosts": 673465,
-          "finalRank": 4,
-          "profileUrl": "https://incels.is/members/rezecel.59719/",
-          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/59719.jpg?v=1797033800"
         },
         {
           "username": "Caesercel",
@@ -151872,8 +151872,8 @@
     {
       "rank": 4,
       "username": "Rezecel",
-      "posts": 673465,
-      "postDelta": 7,
+      "posts": 673467,
+      "postDelta": 9,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
@@ -152088,8 +152088,8 @@
     {
       "rank": 22,
       "username": "Adolf Hitler",
-      "posts": 102017,
-      "postDelta": 2990,
+      "posts": 102019,
+      "postDelta": 2992,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
@@ -152172,8 +152172,8 @@
     {
       "rank": 29,
       "username": "Tšuudi",
-      "posts": 51179,
-      "postDelta": 77,
+      "posts": 51182,
+      "postDelta": 80,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
@@ -152640,8 +152640,8 @@
     {
       "rank": 68,
       "username": "FuckYou",
-      "posts": 27749,
-      "postDelta": 29,
+      "posts": 27750,
+      "postDelta": 30,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
@@ -152724,8 +152724,8 @@
     {
       "rank": 75,
       "username": "Hoodpreet",
-      "posts": 25808,
-      "postDelta": 50,
+      "posts": 25810,
+      "postDelta": 52,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
@@ -152940,8 +152940,8 @@
     {
       "rank": 93,
       "username": "gluttony",
-      "posts": 20502,
-      "postDelta": 24,
+      "posts": 20503,
+      "postDelta": 25,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
