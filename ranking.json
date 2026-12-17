@@ -4,10 +4,10 @@
   "dailyTimeZone": "America/New_York",
   "rankingLimit": 100,
   "source": "https://incels.is/members/?key=most_posts",
-  "updatedAt": "2026-12-17T04:21:43.206Z",
-  "updatedAtMs": 1797481303206,
-  "nextUpdateAt": "2026-12-17T04:55:00.000Z",
-  "nextUpdateAtMs": 1797483300000,
+  "updatedAt": "2026-12-17T04:55:00.999Z",
+  "updatedAtMs": 1797483300999,
+  "nextUpdateAt": "2026-12-17T05:05:00.000Z",
+  "nextUpdateAtMs": 1797483900000,
   "updateIntervalMinutes": null,
   "scheduledScanTimesNewYork": [
     "00:05",
@@ -17,28 +17,28 @@
   "sourcePages": 1,
   "stats": {
     "users": 100,
-    "combinedPosts": 10526459
+    "combinedPosts": 10526469
   },
   "dailyTracking": {
     "dateKey": "2026-12-16",
     "timeZone": "America/New_York",
     "startedAt": 1797397501285,
-    "lastUpdatedAt": 1797481303206,
+    "lastUpdatedAt": 1797483300999,
     "currentLeaders": [
       {
         "dateKey": "2026-12-16",
         "timeZone": "America/New_York",
         "username": "Mobile97",
         "userId": "104669",
-        "postsGained": 1977,
+        "postsGained": 1978,
         "startPosts": 225076,
-        "endPosts": 227053,
+        "endPosts": 227054,
         "finalRank": 8,
         "profileUrl": "https://incels.is/members/mobile97.104669/",
         "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/104669.jpg?v=1796598304",
         "trackingStartedAt": 1797397501285,
-        "trackingEndedAt": 1797481303206,
-        "finalizedAt": 1797481303571,
+        "trackingEndedAt": 1797483300999,
+        "finalizedAt": 1797483301364,
         "isAliased": false
       }
     ],
@@ -47,15 +47,15 @@
       "timeZone": "America/New_York",
       "username": "Mobile97",
       "userId": "104669",
-      "postsGained": 1977,
+      "postsGained": 1978,
       "startPosts": 225076,
-      "endPosts": 227053,
+      "endPosts": 227054,
       "finalRank": 8,
       "profileUrl": "https://incels.is/members/mobile97.104669/",
       "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/104669.jpg?v=1796598304",
       "trackingStartedAt": 1797397501285,
-      "trackingEndedAt": 1797481303206,
-      "finalizedAt": 1797481303571,
+      "trackingEndedAt": 1797483300999,
+      "finalizedAt": 1797483301364,
       "isAliased": false
     }
   },
@@ -152977,7 +152977,7 @@
       "dateKey": "2026-12-16",
       "timeZone": "America/New_York",
       "startedAt": 1797397501285,
-      "lastUpdatedAt": 1797481303206,
+      "lastUpdatedAt": 1797483300999,
       "finalized": false,
       "finalizedAt": null,
       "users": [
@@ -152986,8 +152986,8 @@
           "userId": "104669",
           "isAliased": false,
           "startPosts": 225076,
-          "postsGained": 1977,
-          "endPosts": 227053,
+          "postsGained": 1978,
+          "endPosts": 227054,
           "finalRank": 8,
           "profileUrl": "https://incels.is/members/mobile97.104669/",
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/104669.jpg?v=1796598304"
@@ -153052,8 +153052,8 @@
           "userId": "112280",
           "isAliased": false,
           "startPosts": 102126,
-          "postsGained": 94,
-          "endPosts": 102220,
+          "postsGained": 100,
+          "endPosts": 102226,
           "finalRank": 22,
           "profileUrl": "https://incels.is/members/adolf-hitler.112280/",
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/112280.jpg?v=1795658172"
@@ -153213,6 +153213,17 @@
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/48265.jpg?v=1797298440"
         },
         {
+          "username": "FuckYou",
+          "userId": "63622",
+          "isAliased": false,
+          "startPosts": 27759,
+          "postsGained": 13,
+          "endPosts": 27772,
+          "finalRank": 68,
+          "profileUrl": "https://incels.is/members/fuckyou.63622/",
+          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/63622.jpg?v=1796149530"
+        },
+        {
           "username": "Grimm",
           "userId": "72847",
           "isAliased": false,
@@ -153222,17 +153233,6 @@
           "finalRank": 24,
           "profileUrl": "https://incels.is/members/grimm.72847/",
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/72847.jpg?v=1797161659"
-        },
-        {
-          "username": "FuckYou",
-          "userId": "63622",
-          "isAliased": false,
-          "startPosts": 27759,
-          "postsGained": 12,
-          "endPosts": 27771,
-          "finalRank": 68,
-          "profileUrl": "https://incels.is/members/fuckyou.63622/",
-          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/63622.jpg?v=1796149530"
         },
         {
           "username": "DepravedAndDeprived",
@@ -153488,6 +153488,17 @@
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/34.jpg?v=1791881227"
         },
         {
+          "username": "???failure???",
+          "userId": "32391",
+          "isAliased": false,
+          "startPosts": 36939,
+          "postsGained": 1,
+          "endPosts": 36940,
+          "finalRank": 47,
+          "profileUrl": "https://incels.is/members/failure.32391/",
+          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/32391.jpg?v=1793491657"
+        },
+        {
           "username": "Kent88",
           "userId": "95440",
           "isAliased": false,
@@ -153519,6 +153530,17 @@
           "finalRank": 99,
           "profileUrl": "https://incels.is/members/old-ironsides.47585/",
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/47585.jpg?v=1789362978"
+        },
+        {
+          "username": "Give Up",
+          "userId": "104791",
+          "isAliased": false,
+          "startPosts": 19271,
+          "postsGained": 1,
+          "endPosts": 19272,
+          "finalRank": 100,
+          "profileUrl": "https://incels.is/members/give-up.104791/",
+          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/104791.jpg?v=1797472806"
         },
         {
           "username": "Animecel2D",
@@ -153728,17 +153750,6 @@
           "finalRank": 45,
           "profileUrl": "https://incels.is/members/wrath.75255/",
           "avatarUrl": ""
-        },
-        {
-          "username": "???failure???",
-          "userId": "32391",
-          "isAliased": false,
-          "startPosts": 36939,
-          "postsGained": 0,
-          "endPosts": 36939,
-          "finalRank": 47,
-          "profileUrl": "https://incels.is/members/failure.32391/",
-          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/32391.jpg?v=1793491657"
         },
         {
           "username": "Dregster",
@@ -154049,17 +154060,6 @@
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/15548.jpg?v=1556997777"
         },
         {
-          "username": "Give Up",
-          "userId": "104791",
-          "isAliased": false,
-          "startPosts": 19271,
-          "postsGained": 0,
-          "endPosts": 19271,
-          "finalRank": 100,
-          "profileUrl": "https://incels.is/members/give-up.104791/",
-          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/104791.jpg?v=1797472806"
-        },
-        {
           "username": "Govid_Dorious",
           "userId": "49917",
           "isAliased": false,
@@ -154183,8 +154183,8 @@
     {
       "rank": 8,
       "username": "Mobile97",
-      "posts": 227053,
-      "postDelta": 1977,
+      "posts": 227054,
+      "postDelta": 1978,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
@@ -154351,8 +154351,8 @@
     {
       "rank": 22,
       "username": "Adolf Hitler",
-      "posts": 102220,
-      "postDelta": 94,
+      "posts": 102226,
+      "postDelta": 100,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
@@ -154651,8 +154651,8 @@
     {
       "rank": 47,
       "username": "???failure???",
-      "posts": 36939,
-      "postDelta": 0,
+      "posts": 36940,
+      "postDelta": 1,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
@@ -154903,8 +154903,8 @@
     {
       "rank": 68,
       "username": "FuckYou",
-      "posts": 27771,
-      "postDelta": 12,
+      "posts": 27772,
+      "postDelta": 13,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
@@ -155287,10 +155287,10 @@
     {
       "rank": 100,
       "username": "Give Up",
-      "posts": 19271,
-      "postDelta": 0,
-      "rankDelta": null,
-      "isNew": true,
+      "posts": 19272,
+      "postDelta": 1,
+      "rankDelta": 0,
+      "isNew": false,
       "isAliased": false,
       "userId": "104791",
       "profileUrl": "https://incels.is/members/give-up.104791/",
