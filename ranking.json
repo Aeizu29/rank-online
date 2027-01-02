@@ -4,8 +4,8 @@
   "dailyTimeZone": "America/New_York",
   "rankingLimit": 100,
   "source": "https://incels.is/members/?key=most_posts",
-  "updatedAt": "2027-01-02T05:05:01.206Z",
-  "updatedAtMs": 1798866301206,
+  "updatedAt": "2027-01-02T06:26:34.156Z",
+  "updatedAtMs": 1798871194156,
   "nextUpdateAt": "2027-01-03T04:55:00.000Z",
   "nextUpdateAtMs": 1798952100000,
   "updateIntervalMinutes": null,
@@ -17,15 +17,47 @@
   "sourcePages": 1,
   "stats": {
     "users": 100,
-    "combinedPosts": 10713793
+    "combinedPosts": 10713812
   },
   "dailyTracking": {
     "dateKey": "2027-01-02",
     "timeZone": "America/New_York",
     "startedAt": 1798866301206,
-    "lastUpdatedAt": 1798866301206,
-    "currentLeaders": [],
-    "currentLeader": null
+    "lastUpdatedAt": 1798871194156,
+    "currentLeaders": [
+      {
+        "dateKey": "2027-01-02",
+        "timeZone": "America/New_York",
+        "username": "Frosty",
+        "userId": "112280",
+        "postsGained": 16,
+        "startPosts": 130787,
+        "endPosts": 130803,
+        "finalRank": 14,
+        "profileUrl": "https://incels.is/members/frosty.112280/",
+        "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/112280.jpg?v=1798855554",
+        "trackingStartedAt": 1798866301206,
+        "trackingEndedAt": 1798871194156,
+        "finalizedAt": 1798871194506,
+        "isAliased": false
+      }
+    ],
+    "currentLeader": {
+      "dateKey": "2027-01-02",
+      "timeZone": "America/New_York",
+      "username": "Frosty",
+      "userId": "112280",
+      "postsGained": 16,
+      "startPosts": 130787,
+      "endPosts": 130803,
+      "finalRank": 14,
+      "profileUrl": "https://incels.is/members/frosty.112280/",
+      "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/112280.jpg?v=1798855554",
+      "trackingStartedAt": 1798866301206,
+      "trackingEndedAt": 1798871194156,
+      "finalizedAt": 1798871194506,
+      "isAliased": false
+    }
   },
   "dailyWinners": [
     {
@@ -172153,10 +172185,43 @@
       "dateKey": "2027-01-02",
       "timeZone": "America/New_York",
       "startedAt": 1798866301206,
-      "lastUpdatedAt": 1798866301206,
+      "lastUpdatedAt": 1798871194156,
       "finalized": false,
       "finalizedAt": null,
       "users": [
+        {
+          "username": "Frosty",
+          "userId": "112280",
+          "isAliased": false,
+          "startPosts": 130787,
+          "postsGained": 16,
+          "endPosts": 130803,
+          "finalRank": 14,
+          "profileUrl": "https://incels.is/members/frosty.112280/",
+          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/112280.jpg?v=1798855554"
+        },
+        {
+          "username": "SociallyStunted",
+          "userId": "82228",
+          "isAliased": false,
+          "startPosts": 105329,
+          "postsGained": 2,
+          "endPosts": 105331,
+          "finalRank": 20,
+          "profileUrl": "https://incels.is/members/sociallystunted.82228/",
+          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/82228.jpg?v=1796237759"
+        },
+        {
+          "username": "Diddy",
+          "userId": "48620",
+          "isAliased": false,
+          "startPosts": 37708,
+          "postsGained": 1,
+          "endPosts": 37709,
+          "finalRank": 45,
+          "profileUrl": "https://incels.is/members/diddy.48620/",
+          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/48620.jpg?v=1798156556"
+        },
         {
           "username": "Animecel2D",
           "userId": "3107",
@@ -172301,17 +172366,6 @@
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/33070.jpg?v=1798731821"
         },
         {
-          "username": "Frosty",
-          "userId": "112280",
-          "isAliased": false,
-          "startPosts": 130787,
-          "postsGained": 0,
-          "endPosts": 130787,
-          "finalRank": 14,
-          "profileUrl": "https://incels.is/members/frosty.112280/",
-          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/112280.jpg?v=1798855554"
-        },
-        {
           "username": "Grodd",
           "userId": "59741",
           "isAliased": false,
@@ -172365,17 +172419,6 @@
           "finalRank": 19,
           "profileUrl": "https://incels.is/members/emba.18638/",
           "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/18638.jpg?v=1683770519"
-        },
-        {
-          "username": "SociallyStunted",
-          "userId": "82228",
-          "isAliased": false,
-          "startPosts": 105329,
-          "postsGained": 0,
-          "endPosts": 105329,
-          "finalRank": 20,
-          "profileUrl": "https://incels.is/members/sociallystunted.82228/",
-          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/82228.jpg?v=1796237759"
         },
         {
           "username": "Trident",
@@ -172640,17 +172683,6 @@
           "finalRank": 44,
           "profileUrl": "https://incels.is/members/wrath.75255/",
           "avatarUrl": ""
-        },
-        {
-          "username": "Diddy",
-          "userId": "48620",
-          "isAliased": false,
-          "startPosts": 37708,
-          "postsGained": 0,
-          "endPosts": 37708,
-          "finalRank": 45,
-          "profileUrl": "https://incels.is/members/diddy.48620/",
-          "avatarUrl": "https://raw.githubusercontent.com/aeizu29/rank-online/main/avatars/48620.jpg?v=1798156556"
         },
         {
           "username": "???failure???",
@@ -173420,8 +173452,8 @@
     {
       "rank": 14,
       "username": "Frosty",
-      "posts": 130787,
-      "postDelta": 0,
+      "posts": 130803,
+      "postDelta": 16,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
@@ -173492,8 +173524,8 @@
     {
       "rank": 20,
       "username": "SociallyStunted",
-      "posts": 105329,
-      "postDelta": 0,
+      "posts": 105331,
+      "postDelta": 2,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
@@ -173792,8 +173824,8 @@
     {
       "rank": 45,
       "username": "Diddy",
-      "posts": 37708,
-      "postDelta": 0,
+      "posts": 37709,
+      "postDelta": 1,
       "rankDelta": 0,
       "isNew": false,
       "isAliased": false,
